@@ -1,0 +1,8 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: ignore uploaded images if you prefer keeping only seeded/default images
+# public/images/pedals/pedal_*
