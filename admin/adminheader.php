@@ -28,6 +28,7 @@ $cssPath = __DIR__ . '/public/css/style.css';
         <nav class="nav-links">
             <a href="<?= $base ?>admin/index.php">dashboard</a>
             <a href="<?= $base ?>admin/orders.php">orders</a>
+            <a href="<?= $base ?>admin/inventory.php">inventory</a>
             <a href="<?= $base ?>index.php">catalog</a>
             <?php if ($user): ?>
                 <span><?= e(strtolower($user['full_name'])) ?>(admin)</span>
